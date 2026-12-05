@@ -9,6 +9,9 @@ I'm Nathan Sheffler, a Mechanical & Energy Engineering student at the University
 
 ## Selected Engineering Projects
 
+### [SolidWorks Roadster](projects/solidworks-roadster/README.md)
+- Ongoing CAD project covering the roadster assembly, individual components, and design revisions.
+
 ### Cantilever Material Storage System
 - Evaluated a cantilever storage concept for manufacturing material.
 - Portfolio focus: design tradeoffs and feasibility.
